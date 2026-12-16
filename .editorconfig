@@ -1,5 +1,5 @@
-# 程式碼風格規範（建置時強制檢查，違反即編譯失敗）
-# 說明見 docs/CODING_GUIDELINES.md
+# 程式碼規範（lint）：建置時強制檢查，違反即編譯失敗
+# 來源：.NET code style (IDE*)、.NET analyzers (CA*)、StyleCop (SA*)、PublicApiAnalyzers (RS*)
 root = true
 
 [*]
@@ -132,6 +132,18 @@ dotnet_diagnostic.CA1307.severity = warning           # 字串比較要指定 St
 dotnet_diagnostic.CA1822.severity = suggestion
 dotnet_diagnostic.RS0026.severity = none              # 允許多載都有選用參數
 dotnet_diagnostic.RS0027.severity = none
+
+# ---- StyleCop ----
+dotnet_diagnostic.SA1101.severity = none              # 不寫 this.（與 IDE0003 一致）
+dotnet_diagnostic.SA1309.severity = none              # 私有欄位允許 _ 開頭
+dotnet_diagnostic.SA1633.severity = none              # 不要求檔頭版權註解
+dotnet_diagnostic.SA1600.severity = none              # 文件註解由 CS1591 管（只要求公開成員）
+dotnet_diagnostic.SA1413.severity = none              # 不強制尾隨逗號
+dotnet_diagnostic.SA1402.severity = warning           # 一個檔案只放一個型別
+dotnet_diagnostic.SA1649.severity = warning           # 檔名 = 型別名稱
+dotnet_diagnostic.SA1201.severity = warning           # 成員種類順序
+dotnet_diagnostic.SA1202.severity = warning           # public → internal → private
+dotnet_diagnostic.SA1204.severity = warning           # static 在 instance 前
 
 [tests/**.cs]
 dotnet_diagnostic.CA1062.severity = none

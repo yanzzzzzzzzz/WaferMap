@@ -1,0 +1,8 @@
+# 所有文字檔在任何平台都用 LF，與 .editorconfig 的 end_of_line = lf 一致
+# （Windows 的 git 預設 autocrlf 會轉成 CRLF，導致 dotnet format 失敗）
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.ico binary
+*.snk binary

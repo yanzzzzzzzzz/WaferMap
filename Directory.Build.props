@@ -1,5 +1,5 @@
 <Project>
-  <!-- 全部專案共用的設定。規範說明見 docs/CODING_GUIDELINES.md -->
+  <!-- 全部專案共用的設定。程式碼規範由 lint 強制：.editorconfig + .NET analyzers + StyleCop，警告即錯誤 -->
   <PropertyGroup>
     <LangVersion>latest</LangVersion>
     <Nullable>enable</Nullable>
@@ -10,6 +10,12 @@
     <Deterministic>true</Deterministic>
     <ContinuousIntegrationBuild Condition="'$(CI)' == 'true'">true</ContinuousIntegrationBuild>
   </PropertyGroup>
+
+  <!-- Lint -->
+  <ItemGroup>
+    <PackageReference Include="StyleCop.Analyzers" PrivateAssets="all" />
+    <AdditionalFiles Include="$(MSBuildThisFileDirectory)stylecop.json" Link="stylecop.json" Visible="false" />
+  </ItemGroup>
 
   <!-- 套件中繼資料 -->
   <PropertyGroup>

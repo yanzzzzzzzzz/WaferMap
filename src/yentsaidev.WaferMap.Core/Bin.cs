@@ -7,7 +7,7 @@ namespace YentsaiDev.WaferMap;
 /// </summary>
 public sealed class Bin
 {
-    /// <summary>Initializes a new bin.</summary>
+    /// <summary>Initializes a new instance of the <see cref="Bin"/> class.</summary>
     /// <param name="code">The unique code of the bin within its <see cref="BinTable"/>.</param>
     /// <param name="name">The display name, such as <c>OK</c>.</param>
     /// <param name="color">The color used to draw dies in this bin.</param>

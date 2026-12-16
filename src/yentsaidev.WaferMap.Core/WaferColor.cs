@@ -9,7 +9,7 @@ namespace YentsaiDev.WaferMap;
 /// </summary>
 public readonly struct WaferColor : IEquatable<WaferColor>
 {
-    /// <summary>Initializes a new color from its components.</summary>
+    /// <summary>Initializes a new instance of the <see cref="WaferColor"/> struct.</summary>
     /// <param name="r">Red component.</param>
     /// <param name="g">Green component.</param>
     /// <param name="b">Blue component.</param>
@@ -33,6 +33,18 @@ public readonly struct WaferColor : IEquatable<WaferColor>
 
     /// <summary>Gets the alpha component; 255 is fully opaque.</summary>
     public byte A { get; }
+
+    /// <summary>Compares two colors for equality.</summary>
+    /// <param name="left">The first color.</param>
+    /// <param name="right">The second color.</param>
+    /// <returns><see langword="true"/> when all components are equal.</returns>
+    public static bool operator ==(WaferColor left, WaferColor right) => left.Equals(right);
+
+    /// <summary>Compares two colors for inequality.</summary>
+    /// <param name="left">The first color.</param>
+    /// <param name="right">The second color.</param>
+    /// <returns><see langword="true"/> when any component differs.</returns>
+    public static bool operator !=(WaferColor left, WaferColor right) => !left.Equals(right);
 
     /// <summary>
     /// Parses <c>#RRGGBB</c> or <c>#AARRGGBB</c> (the same alpha-first order as WinForms and WPF).
@@ -98,16 +110,4 @@ public readonly struct WaferColor : IEquatable<WaferColor>
 
     /// <inheritdoc/>
     public override string ToString() => ToHex();
-
-    /// <summary>Compares two colors for equality.</summary>
-    /// <param name="left">The first color.</param>
-    /// <param name="right">The second color.</param>
-    /// <returns><see langword="true"/> when all components are equal.</returns>
-    public static bool operator ==(WaferColor left, WaferColor right) => left.Equals(right);
-
-    /// <summary>Compares two colors for inequality.</summary>
-    /// <param name="left">The first color.</param>
-    /// <param name="right">The second color.</param>
-    /// <returns><see langword="true"/> when any component differs.</returns>
-    public static bool operator !=(WaferColor left, WaferColor right) => !left.Equals(right);
 }

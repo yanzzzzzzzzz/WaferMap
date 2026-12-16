@@ -14,7 +14,7 @@ public sealed class BinTable : IReadOnlyList<Bin>
     private readonly Bin[] _bins;
     private readonly Dictionary<int, Bin> _byCode;
 
-    /// <summary>Initializes a new table from the given bins, keeping their order.</summary>
+    /// <summary>Initializes a new instance of the <see cref="BinTable"/> class, keeping the order of <paramref name="bins"/>.</summary>
     /// <param name="bins">The bins.</param>
     /// <exception cref="ArgumentNullException"><paramref name="bins"/> or one of its items is <see langword="null"/>.</exception>
     /// <exception cref="ArgumentException">Two bins share the same code.</exception>

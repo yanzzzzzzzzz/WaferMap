@@ -24,7 +24,7 @@ dotnet format --verify-no-changes
 ```
 
 - Specification: [docs/SPEC.md](docs/SPEC.md)
-- Coding guidelines: [docs/CODING_GUIDELINES.md](docs/CODING_GUIDELINES.md)
+- Code style is enforced by lint (`.editorconfig`, .NET analyzers, StyleCop); any violation fails the build.
 
 ## License
 
