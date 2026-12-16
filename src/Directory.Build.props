@@ -1,0 +1,30 @@
+<Project>
+  <Import Project="$([MSBuild]::GetPathOfFileAbove('Directory.Build.props', '$(MSBuildThisFileDirectory)../'))" />
+
+  <!-- 發佈到 NuGet 的函式庫專案 -->
+  <PropertyGroup>
+    <IsPackable>true</IsPackable>
+    <!-- net48 加上 ImplicitUsings 會引用到不存在的 System.Net.Http，所以函式庫一律寫明確 using -->
+    <ImplicitUsings>disable</ImplicitUsings>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="$(MSBuildThisFileDirectory)../README.md" Pack="true" PackagePath="/" Visible="false" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- 讓 netstandard2.0 / net48 也能用新版 C# 功能（init、NotNullWhen…），不會出現在套件相依中 -->
+    <PackageReference Include="PolySharp" PrivateAssets="all" />
+    <!-- 公開 API 變動必須記錄在 PublicAPI.*.txt，防止不小心破壞相容性 -->
+    <PackageReference Include="Microsoft.CodeAnalysis.PublicApiAnalyzers" PrivateAssets="all" />
+    <AdditionalFiles Include="PublicAPI.Shipped.txt" />
+    <AdditionalFiles Include="PublicAPI.Unshipped.txt" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="$(AssemblyName).Tests" />
+  </ItemGroup>
+</Project>

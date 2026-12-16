@@ -1,0 +1,32 @@
+#nullable enable
+override YentsaiDev.WaferMap.Bin.ToString() -> string!
+override YentsaiDev.WaferMap.WaferColor.Equals(object? obj) -> bool
+override YentsaiDev.WaferMap.WaferColor.GetHashCode() -> int
+override YentsaiDev.WaferMap.WaferColor.ToString() -> string!
+static YentsaiDev.WaferMap.WaferColor.FromHex(string! hex) -> YentsaiDev.WaferMap.WaferColor
+static YentsaiDev.WaferMap.WaferColor.operator !=(YentsaiDev.WaferMap.WaferColor left, YentsaiDev.WaferMap.WaferColor right) -> bool
+static YentsaiDev.WaferMap.WaferColor.operator ==(YentsaiDev.WaferMap.WaferColor left, YentsaiDev.WaferMap.WaferColor right) -> bool
+static YentsaiDev.WaferMap.WaferColor.TryFromHex(string? hex, out YentsaiDev.WaferMap.WaferColor color) -> bool
+YentsaiDev.WaferMap.Bin
+YentsaiDev.WaferMap.Bin.Bin(int code, string! name, YentsaiDev.WaferMap.WaferColor color, bool isPass) -> void
+YentsaiDev.WaferMap.Bin.Code.get -> int
+YentsaiDev.WaferMap.Bin.Color.get -> YentsaiDev.WaferMap.WaferColor
+YentsaiDev.WaferMap.Bin.IsPass.get -> bool
+YentsaiDev.WaferMap.Bin.Name.get -> string!
+YentsaiDev.WaferMap.BinTable
+YentsaiDev.WaferMap.BinTable.BinTable(System.Collections.Generic.IEnumerable<YentsaiDev.WaferMap.Bin!>! bins) -> void
+YentsaiDev.WaferMap.BinTable.Contains(int code) -> bool
+YentsaiDev.WaferMap.BinTable.Count.get -> int
+YentsaiDev.WaferMap.BinTable.GetByCode(int code) -> YentsaiDev.WaferMap.Bin!
+YentsaiDev.WaferMap.BinTable.GetEnumerator() -> System.Collections.Generic.IEnumerator<YentsaiDev.WaferMap.Bin!>!
+YentsaiDev.WaferMap.BinTable.this[int index].get -> YentsaiDev.WaferMap.Bin!
+YentsaiDev.WaferMap.BinTable.TryGetByCode(int code, out YentsaiDev.WaferMap.Bin? bin) -> bool
+YentsaiDev.WaferMap.WaferColor
+YentsaiDev.WaferMap.WaferColor.A.get -> byte
+YentsaiDev.WaferMap.WaferColor.B.get -> byte
+YentsaiDev.WaferMap.WaferColor.Equals(YentsaiDev.WaferMap.WaferColor other) -> bool
+YentsaiDev.WaferMap.WaferColor.G.get -> byte
+YentsaiDev.WaferMap.WaferColor.R.get -> byte
+YentsaiDev.WaferMap.WaferColor.ToHex() -> string!
+YentsaiDev.WaferMap.WaferColor.WaferColor() -> void
+YentsaiDev.WaferMap.WaferColor.WaferColor(byte r, byte g, byte b, byte a = 255) -> void

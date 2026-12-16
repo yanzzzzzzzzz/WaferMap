@@ -1,0 +1,25 @@
+<Project>
+  <!-- 全部專案共用的設定。規範說明見 docs/CODING_GUIDELINES.md -->
+  <PropertyGroup>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <AnalysisLevel>latest-recommended</AnalysisLevel>
+    <EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <Deterministic>true</Deterministic>
+    <ContinuousIntegrationBuild Condition="'$(CI)' == 'true'">true</ContinuousIntegrationBuild>
+  </PropertyGroup>
+
+  <!-- 套件中繼資料 -->
+  <PropertyGroup>
+    <VersionPrefix>0.1.0</VersionPrefix>
+    <Authors>yentsaidev</Authors>
+    <Copyright>Copyright (c) 2026 yentsaidev</Copyright>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageTags>wafer;wafermap;semiconductor;bin;winforms;wpf</PackageTags>
+    <RepositoryUrl>https://github.com/yanzzzzzzzzz/WaferMap</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageProjectUrl>https://github.com/yanzzzzzzzzz/WaferMap</PackageProjectUrl>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,9 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <RootNamespace>YentsaiDev.WaferMap</RootNamespace>
+    <Description>Wafer map data model for OP die marking: bins, geometry, coordinates, undo/redo, JSON and statistics. UI-independent.</Description>
+  </PropertyGroup>
+
+</Project>

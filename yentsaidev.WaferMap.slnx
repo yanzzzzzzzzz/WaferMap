@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/yentsaidev.WaferMap.Core/yentsaidev.WaferMap.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/yentsaidev.WaferMap.Core.Tests/yentsaidev.WaferMap.Core.Tests.csproj" />
+  </Folder>
+</Solution>
