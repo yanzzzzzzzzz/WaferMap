@@ -6,4 +6,8 @@
     <Description>Wafer map data model for OP die marking: bins, geometry, coordinates, undo/redo, JSON and statistics. UI-independent.</Description>
   </PropertyGroup>
 
+  <ItemGroup>
+    <PackageReference Include="System.Text.Json" />
+  </ItemGroup>
+
 </Project>

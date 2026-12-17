@@ -4,6 +4,8 @@
     <TargetFramework>net10.0</TargetFramework>
     <OutputType>Exe</OutputType>
     <RootNamespace>YentsaiDev.WaferMap.Tests</RootNamespace>
+    <!-- 關掉反射式 JSON 序列化，確保函式庫在 trimming / Native AOT 的應用程式中也能用 -->
+    <JsonSerializerIsReflectionEnabledByDefault>false</JsonSerializerIsReflectionEnabledByDefault>
   </PropertyGroup>
 
   <ItemGroup>

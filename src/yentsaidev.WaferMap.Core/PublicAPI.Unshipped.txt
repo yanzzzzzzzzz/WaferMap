@@ -30,3 +30,157 @@ YentsaiDev.WaferMap.WaferColor.R.get -> byte
 YentsaiDev.WaferMap.WaferColor.ToHex() -> string!
 YentsaiDev.WaferMap.WaferColor.WaferColor() -> void
 YentsaiDev.WaferMap.WaferColor.WaferColor(byte r, byte g, byte b, byte a = 255) -> void
+const YentsaiDev.WaferMap.WaferBuilder.MaxDieCount = 1000000 -> int
+const YentsaiDev.WaferMap.WaferHistory.DefaultMaxDepth = 1000 -> int
+override YentsaiDev.WaferMap.Die.ToString() -> string!
+override YentsaiDev.WaferMap.DieCoordinate.Equals(object? obj) -> bool
+override YentsaiDev.WaferMap.DieCoordinate.GetHashCode() -> int
+override YentsaiDev.WaferMap.DieCoordinate.ToString() -> string!
+override YentsaiDev.WaferMap.PointMm.Equals(object? obj) -> bool
+override YentsaiDev.WaferMap.PointMm.GetHashCode() -> int
+override YentsaiDev.WaferMap.PointMm.ToString() -> string!
+static YentsaiDev.WaferMap.DieCoordinate.operator !=(YentsaiDev.WaferMap.DieCoordinate left, YentsaiDev.WaferMap.DieCoordinate right) -> bool
+static YentsaiDev.WaferMap.DieCoordinate.operator ==(YentsaiDev.WaferMap.DieCoordinate left, YentsaiDev.WaferMap.DieCoordinate right) -> bool
+static YentsaiDev.WaferMap.PointMm.operator !=(YentsaiDev.WaferMap.PointMm left, YentsaiDev.WaferMap.PointMm right) -> bool
+static YentsaiDev.WaferMap.PointMm.operator ==(YentsaiDev.WaferMap.PointMm left, YentsaiDev.WaferMap.PointMm right) -> bool
+static YentsaiDev.WaferMap.Wafer.FromJson(string! json) -> YentsaiDev.WaferMap.Wafer!
+static YentsaiDev.WaferMap.WaferBuilder.FromDies(YentsaiDev.WaferMap.WaferGeometry! geometry, YentsaiDev.WaferMap.BinTable! bins, System.Collections.Generic.IEnumerable<YentsaiDev.WaferMap.DieDefinition!>! dies, YentsaiDev.WaferMap.WaferCoordinateSystem? coordinateSystem = null) -> YentsaiDev.WaferMap.Wafer!
+static YentsaiDev.WaferMap.WaferBuilder.FromGeometry(YentsaiDev.WaferMap.WaferGeometry! geometry, YentsaiDev.WaferMap.BinTable! bins, YentsaiDev.WaferMap.WaferGenerationOptions? options = null) -> YentsaiDev.WaferMap.Wafer!
+YentsaiDev.WaferMap.BinSummary
+YentsaiDev.WaferMap.BinSummary.FailCount.get -> int
+YentsaiDev.WaferMap.BinSummary.Items.get -> System.Collections.Generic.IReadOnlyList<YentsaiDev.WaferMap.BinSummaryItem!>!
+YentsaiDev.WaferMap.BinSummary.ModifiedCount.get -> int
+YentsaiDev.WaferMap.BinSummary.PassCount.get -> int
+YentsaiDev.WaferMap.BinSummary.Tested.get -> int
+YentsaiDev.WaferMap.BinSummary.Total.get -> int
+YentsaiDev.WaferMap.BinSummary.Untested.get -> int
+YentsaiDev.WaferMap.BinSummary.Yield.get -> double?
+YentsaiDev.WaferMap.BinSummaryItem
+YentsaiDev.WaferMap.BinSummaryItem.Bin.get -> YentsaiDev.WaferMap.Bin!
+YentsaiDev.WaferMap.BinSummaryItem.Count.get -> int
+YentsaiDev.WaferMap.BinSummaryItem.Ratio.get -> double
+YentsaiDev.WaferMap.Die
+YentsaiDev.WaferMap.Die.Coordinate.get -> YentsaiDev.WaferMap.DieCoordinate
+YentsaiDev.WaferMap.Die.CurrentBin.get -> int?
+YentsaiDev.WaferMap.Die.IsEdge.get -> bool
+YentsaiDev.WaferMap.Die.IsLocked.get -> bool
+YentsaiDev.WaferMap.Die.IsModified.get -> bool
+YentsaiDev.WaferMap.Die.OriginalBin.get -> int?
+YentsaiDev.WaferMap.Die.X.get -> int
+YentsaiDev.WaferMap.Die.Y.get -> int
+YentsaiDev.WaferMap.DieChange
+YentsaiDev.WaferMap.DieChange.Die.get -> YentsaiDev.WaferMap.Die!
+YentsaiDev.WaferMap.DieChange.DieChange() -> void
+YentsaiDev.WaferMap.DieChange.NewBin.get -> int?
+YentsaiDev.WaferMap.DieChange.OldBin.get -> int?
+YentsaiDev.WaferMap.DieChangeReason
+YentsaiDev.WaferMap.DieChangeReason.Edit = 0 -> YentsaiDev.WaferMap.DieChangeReason
+YentsaiDev.WaferMap.DieChangeReason.Lock = 3 -> YentsaiDev.WaferMap.DieChangeReason
+YentsaiDev.WaferMap.DieChangeReason.Redo = 2 -> YentsaiDev.WaferMap.DieChangeReason
+YentsaiDev.WaferMap.DieChangeReason.Undo = 1 -> YentsaiDev.WaferMap.DieChangeReason
+YentsaiDev.WaferMap.DieCoordinate
+YentsaiDev.WaferMap.DieCoordinate.DieCoordinate() -> void
+YentsaiDev.WaferMap.DieCoordinate.DieCoordinate(int x, int y) -> void
+YentsaiDev.WaferMap.DieCoordinate.Equals(YentsaiDev.WaferMap.DieCoordinate other) -> bool
+YentsaiDev.WaferMap.DieCoordinate.X.get -> int
+YentsaiDev.WaferMap.DieCoordinate.Y.get -> int
+YentsaiDev.WaferMap.DieDefinition
+YentsaiDev.WaferMap.DieDefinition.CurrentBin.get -> int?
+YentsaiDev.WaferMap.DieDefinition.CurrentBin.set -> void
+YentsaiDev.WaferMap.DieDefinition.DieDefinition(int x, int y) -> void
+YentsaiDev.WaferMap.DieDefinition.IsEdge.get -> bool
+YentsaiDev.WaferMap.DieDefinition.IsEdge.set -> void
+YentsaiDev.WaferMap.DieDefinition.IsLocked.get -> bool
+YentsaiDev.WaferMap.DieDefinition.IsLocked.set -> void
+YentsaiDev.WaferMap.DieDefinition.OriginalBin.get -> int?
+YentsaiDev.WaferMap.DieDefinition.OriginalBin.set -> void
+YentsaiDev.WaferMap.DieDefinition.X.get -> int
+YentsaiDev.WaferMap.DieDefinition.Y.get -> int
+YentsaiDev.WaferMap.DiesChangedEventArgs
+YentsaiDev.WaferMap.DiesChangedEventArgs.Changes.get -> System.Collections.Generic.IReadOnlyList<YentsaiDev.WaferMap.DieChange>!
+YentsaiDev.WaferMap.DiesChangedEventArgs.Reason.get -> YentsaiDev.WaferMap.DieChangeReason
+YentsaiDev.WaferMap.OrientationMark
+YentsaiDev.WaferMap.OrientationMark.Flat = 1 -> YentsaiDev.WaferMap.OrientationMark
+YentsaiDev.WaferMap.OrientationMark.None = 2 -> YentsaiDev.WaferMap.OrientationMark
+YentsaiDev.WaferMap.OrientationMark.Notch = 0 -> YentsaiDev.WaferMap.OrientationMark
+YentsaiDev.WaferMap.OrientationMarkPosition
+YentsaiDev.WaferMap.OrientationMarkPosition.Bottom = 0 -> YentsaiDev.WaferMap.OrientationMarkPosition
+YentsaiDev.WaferMap.OrientationMarkPosition.Left = 2 -> YentsaiDev.WaferMap.OrientationMarkPosition
+YentsaiDev.WaferMap.OrientationMarkPosition.Right = 3 -> YentsaiDev.WaferMap.OrientationMarkPosition
+YentsaiDev.WaferMap.OrientationMarkPosition.Top = 1 -> YentsaiDev.WaferMap.OrientationMarkPosition
+YentsaiDev.WaferMap.OriginLocation
+YentsaiDev.WaferMap.OriginLocation.BottomLeft = 2 -> YentsaiDev.WaferMap.OriginLocation
+YentsaiDev.WaferMap.OriginLocation.BottomRight = 3 -> YentsaiDev.WaferMap.OriginLocation
+YentsaiDev.WaferMap.OriginLocation.Center = 4 -> YentsaiDev.WaferMap.OriginLocation
+YentsaiDev.WaferMap.OriginLocation.TopLeft = 0 -> YentsaiDev.WaferMap.OriginLocation
+YentsaiDev.WaferMap.OriginLocation.TopRight = 1 -> YentsaiDev.WaferMap.OriginLocation
+YentsaiDev.WaferMap.PointMm
+YentsaiDev.WaferMap.PointMm.Equals(YentsaiDev.WaferMap.PointMm other) -> bool
+YentsaiDev.WaferMap.PointMm.PointMm() -> void
+YentsaiDev.WaferMap.PointMm.PointMm(double x, double y) -> void
+YentsaiDev.WaferMap.PointMm.X.get -> double
+YentsaiDev.WaferMap.PointMm.Y.get -> double
+YentsaiDev.WaferMap.Wafer
+YentsaiDev.WaferMap.Wafer.Bins.get -> YentsaiDev.WaferMap.BinTable!
+YentsaiDev.WaferMap.Wafer.CoordinateSystem.get -> YentsaiDev.WaferMap.WaferCoordinateSystem!
+YentsaiDev.WaferMap.Wafer.Dies.get -> System.Collections.Generic.IReadOnlyList<YentsaiDev.WaferMap.Die!>!
+YentsaiDev.WaferMap.Wafer.DiesChanged -> System.EventHandler<YentsaiDev.WaferMap.DiesChangedEventArgs!>?
+YentsaiDev.WaferMap.Wafer.Geometry.get -> YentsaiDev.WaferMap.WaferGeometry!
+YentsaiDev.WaferMap.Wafer.GetBinSummary(bool includeEdgeDies = true) -> YentsaiDev.WaferMap.BinSummary!
+YentsaiDev.WaferMap.Wafer.GetDie(int x, int y) -> YentsaiDev.WaferMap.Die!
+YentsaiDev.WaferMap.Wafer.GetDieCenterMm(int x, int y) -> YentsaiDev.WaferMap.PointMm
+YentsaiDev.WaferMap.Wafer.History.get -> YentsaiDev.WaferMap.WaferHistory!
+YentsaiDev.WaferMap.Wafer.SetBin(int x, int y, int? binCode) -> bool
+YentsaiDev.WaferMap.Wafer.SetBins(System.Collections.Generic.IEnumerable<YentsaiDev.WaferMap.DieCoordinate>! coordinates, int? binCode) -> int
+YentsaiDev.WaferMap.Wafer.SetLocked(int x, int y, bool locked) -> void
+YentsaiDev.WaferMap.Wafer.ToJson(bool indented = false) -> string!
+YentsaiDev.WaferMap.Wafer.TryGetDie(int x, int y, out YentsaiDev.WaferMap.Die? die) -> bool
+YentsaiDev.WaferMap.Wafer.TryGetDieAt(YentsaiDev.WaferMap.PointMm point, out YentsaiDev.WaferMap.Die? die) -> bool
+YentsaiDev.WaferMap.WaferBuilder
+YentsaiDev.WaferMap.WaferCoordinateSystem
+YentsaiDev.WaferMap.WaferCoordinateSystem.ReferenceCenterMm.get -> YentsaiDev.WaferMap.PointMm
+YentsaiDev.WaferMap.WaferCoordinateSystem.ReferenceDie.get -> YentsaiDev.WaferMap.DieCoordinate
+YentsaiDev.WaferMap.WaferCoordinateSystem.WaferCoordinateSystem(YentsaiDev.WaferMap.DieCoordinate referenceDie, YentsaiDev.WaferMap.PointMm referenceCenterMm, YentsaiDev.WaferMap.XAxisDirection xAxis = YentsaiDev.WaferMap.XAxisDirection.Right, YentsaiDev.WaferMap.YAxisDirection yAxis = YentsaiDev.WaferMap.YAxisDirection.Down) -> void
+YentsaiDev.WaferMap.WaferCoordinateSystem.XAxis.get -> YentsaiDev.WaferMap.XAxisDirection
+YentsaiDev.WaferMap.WaferCoordinateSystem.YAxis.get -> YentsaiDev.WaferMap.YAxisDirection
+YentsaiDev.WaferMap.WaferGenerationOptions
+YentsaiDev.WaferMap.WaferGenerationOptions.GridOffsetXMm.get -> double
+YentsaiDev.WaferMap.WaferGenerationOptions.GridOffsetXMm.set -> void
+YentsaiDev.WaferMap.WaferGenerationOptions.GridOffsetYMm.get -> double
+YentsaiDev.WaferMap.WaferGenerationOptions.GridOffsetYMm.set -> void
+YentsaiDev.WaferMap.WaferGenerationOptions.Origin.get -> YentsaiDev.WaferMap.OriginLocation
+YentsaiDev.WaferMap.WaferGenerationOptions.Origin.set -> void
+YentsaiDev.WaferMap.WaferGenerationOptions.WaferGenerationOptions() -> void
+YentsaiDev.WaferMap.WaferGenerationOptions.XAxis.get -> YentsaiDev.WaferMap.XAxisDirection
+YentsaiDev.WaferMap.WaferGenerationOptions.XAxis.set -> void
+YentsaiDev.WaferMap.WaferGenerationOptions.YAxis.get -> YentsaiDev.WaferMap.YAxisDirection
+YentsaiDev.WaferMap.WaferGenerationOptions.YAxis.set -> void
+YentsaiDev.WaferMap.WaferGeometry
+YentsaiDev.WaferMap.WaferGeometry.DiameterMm.get -> double
+YentsaiDev.WaferMap.WaferGeometry.DieHeightMm.get -> double
+YentsaiDev.WaferMap.WaferGeometry.DieWidthMm.get -> double
+YentsaiDev.WaferMap.WaferGeometry.EdgeExclusionMm.get -> double
+YentsaiDev.WaferMap.WaferGeometry.EffectiveRadiusMm.get -> double
+YentsaiDev.WaferMap.WaferGeometry.OrientationMark.get -> YentsaiDev.WaferMap.OrientationMark
+YentsaiDev.WaferMap.WaferGeometry.OrientationMarkPosition.get -> YentsaiDev.WaferMap.OrientationMarkPosition
+YentsaiDev.WaferMap.WaferGeometry.PitchXMm.get -> double
+YentsaiDev.WaferMap.WaferGeometry.PitchYMm.get -> double
+YentsaiDev.WaferMap.WaferGeometry.StreetWidthMm.get -> double
+YentsaiDev.WaferMap.WaferGeometry.WaferGeometry(double diameterMm, double dieWidthMm, double dieHeightMm, double streetWidthMm = 0, double edgeExclusionMm = 0, YentsaiDev.WaferMap.OrientationMark orientationMark = YentsaiDev.WaferMap.OrientationMark.Notch, YentsaiDev.WaferMap.OrientationMarkPosition orientationMarkPosition = YentsaiDev.WaferMap.OrientationMarkPosition.Bottom) -> void
+YentsaiDev.WaferMap.WaferHistory
+YentsaiDev.WaferMap.WaferHistory.CanRedo.get -> bool
+YentsaiDev.WaferMap.WaferHistory.CanUndo.get -> bool
+YentsaiDev.WaferMap.WaferHistory.Changed -> System.EventHandler?
+YentsaiDev.WaferMap.WaferHistory.Clear() -> void
+YentsaiDev.WaferMap.WaferHistory.MaxDepth.get -> int
+YentsaiDev.WaferMap.WaferHistory.MaxDepth.set -> void
+YentsaiDev.WaferMap.WaferHistory.Redo() -> bool
+YentsaiDev.WaferMap.WaferHistory.RedoCount.get -> int
+YentsaiDev.WaferMap.WaferHistory.Undo() -> bool
+YentsaiDev.WaferMap.WaferHistory.UndoCount.get -> int
+YentsaiDev.WaferMap.XAxisDirection
+YentsaiDev.WaferMap.XAxisDirection.Left = 1 -> YentsaiDev.WaferMap.XAxisDirection
+YentsaiDev.WaferMap.XAxisDirection.Right = 0 -> YentsaiDev.WaferMap.XAxisDirection
+YentsaiDev.WaferMap.YAxisDirection
+YentsaiDev.WaferMap.YAxisDirection.Down = 0 -> YentsaiDev.WaferMap.YAxisDirection
+YentsaiDev.WaferMap.YAxisDirection.Up = 1 -> YentsaiDev.WaferMap.YAxisDirection

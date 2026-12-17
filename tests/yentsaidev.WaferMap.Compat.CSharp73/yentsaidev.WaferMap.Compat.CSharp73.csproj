@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    相容性檢查（只編譯、不執行）：以 VS2019 預設的 C# 7.3 + .NET Framework 4.8 使用公開 API。
+    公開 API 若用了舊編譯器無法呼叫的語法（init、required…），這個專案會編譯失敗。
+  -->
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>7.3</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <RootNamespace>YentsaiDev.WaferMap.Compat</RootNamespace>
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../../src/yentsaidev.WaferMap.Core/yentsaidev.WaferMap.Core.csproj" />
+  </ItemGroup>
+
+</Project>
